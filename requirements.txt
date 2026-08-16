@@ -1,9 +1,5 @@
+streamlit
 pandas
 numpy
-matplotlib
-seaborn
 scikit-learn
-jupyter
-openpyxl
-sreamlit
-joblid
+joblib
